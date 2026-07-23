@@ -1,0 +1,225 @@
+### Python ###
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+# .python-version
+
+# pipenv
+#Pipfile.lock
+
+# poetry
+#poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm (JetBrains template separate)
+#.idea/
+
+### Python Patch ###
+poetry.toml
+
+# ruff
+.ruff_cache/
+
+# LSP config files
+pyrightconfig.json
+
+### Project Specific ###
+# Documentos reales (estados de cuenta bancarios)
+EDC_*/
+Docs/
+EstadosDeCuenta/
+
+# Archivos generados por el sistema
+*_FOLIADO.pdf
+*_coordenadas.csv
+*_coordenadas_*.csv
+croopedPDF*.pdf
+
+# Logs del sistema
+logs/
+*.log
+
+# Carpetas de salida
+*_Foliado/
+
+# Archivos de respaldo
+*_old.*
+*.bak
+*.backup
+
+# Carpeta de error
+error/
+
+# Configuración local del usuario
+.vscode/
+.idea/
+
+# Instrucciones internas de versionado (no debe publicarse)
+versionar_codigo.md
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Windows
+~$*
+*.tmp
+*.temp
+
+
+# ===========================
+# Custom ignores (added)
+# ===========================
+
+# PDF
+*.pdf
+
+# Excel
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+
+# CSV
+*.csv
+
+.github/
+.UtilsApp/
+EdosCuentaPendientes/
+zzz/
+Documentacion/
+
+# Carpetas con estados de cuenta reales (datos sensibles)
+/2024/
+/2025/
+/2026/
+/estados_cuenta_foliados_egresos/
+/estados_cuenta_foliados_ingresos/
+/estados_cuenta_foliados/
+*.zip
